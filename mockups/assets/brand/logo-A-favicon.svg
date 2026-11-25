@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Ключик">
+  <title>Ключик — фавикон A</title>
+  <rect width="64" height="64" rx="15" fill="#C4704B"/>
+  <g fill="#F6EEE3">
+    <path fill-rule="evenodd" d="M32 8a12.5 12.5 0 1 0 0 25a12.5 12.5 0 0 0 0-25zm0 8.5a4 4 0 1 1 0 8a4 4 0 0 1 0-8z"/>
+    <rect x="28" y="30" width="8" height="26" rx="3"/>
+    <rect x="28" y="43" width="14" height="7" rx="3"/>
+  </g>
+</svg>
