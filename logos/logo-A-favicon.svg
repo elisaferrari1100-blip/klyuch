@@ -1,7 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Ключик">
   <title>Ключик — фавикон</title>
-  <rect width="64" height="64" rx="14" fill="#F6EEE3"/>
-  <mask id="k"><rect width="64" height="64" fill="#fff"/><path fill="#000" d="M32 43.35 34.1 38.55C35 36.7 35.35 35.9 35.35 35.35 35.35 33.15 33.85 31.95 32 31.95 30.15 31.95 28.65 33.15 28.65 35.35 28.65 35.9 29 36.7 29.9 38.55Z"/></mask>
-  <path fill="#C4704B" d="M32 25C24.5 19.5 18.5 20 18.5 26.5 18.5 33 18.5 41 32 52 45.5 41 45.5 33 45.5 26.5 45.5 20 39.5 19.5 32 25z" mask="url(#k)"/>
-  <path fill="#C4704B" d="M18.5 25.5V11.5C18.5 4.2 26 1.5 32 2c6 .5 13 4.5 16 10.2l-3.2 1.5C41.5 9.5 37 6.5 32 6.5 26 6.5 22.5 9 22.5 11.5v14h-4z"/>
+  <image width="64" height="64" href="logo-A-favicon.png"/>
 </svg>
