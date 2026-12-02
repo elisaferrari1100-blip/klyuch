@@ -21,7 +21,7 @@ for (const rel of required) {
 
 for (const rel of ['mockups/mockup-A.html', 'mockups/mockup-B.html']) {
   const html = readFileSync(join(root, rel), 'utf8');
-  if (!html.includes('footer__bar') || !html.includes('footer__menu')) {
+  if (!html.includes('footer__strip') || !html.includes('footer__item')) {
     console.error(`build: compact footer markup not found in ${rel}`);
     process.exit(1);
   }
