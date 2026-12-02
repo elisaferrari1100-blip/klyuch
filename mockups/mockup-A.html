@@ -124,7 +124,7 @@ nav{display:none;position:absolute;left:0;right:0;top:72px;background:var(--hdr)
 /* «Знакомо?» — карточки запросов */
 .sec--familiar{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--page) 0%,#F8F2E9 42%,var(--page) 100%)}
 .sec--familiar .wrap{position:relative;z-index:1}
-.sec--familiar__frame{position:absolute;inset:8px clamp(0px,1vw,12px);pointer-events:none;z-index:0;background:url(assets/decor/familiar-doodles-border.png) center/contain no-repeat;opacity:.92;filter:saturate(.92) contrast(1.02)}
+.sec--familiar__frame{position:absolute;inset:8px clamp(0px,1vw,12px);pointer-events:none;z-index:0;background:url(assets/decor/familiar-doodles-border.png) center/contain no-repeat;opacity:.32;filter:saturate(.85) contrast(.98)}
 .pain-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .pain-card{background:#fff;border-radius:22px;padding:26px 24px 30px;position:relative;overflow:hidden;border:1px solid var(--line);box-shadow:0 6px 28px rgba(63,50,42,.07);transition:transform .4s cubic-bezier(.22,.9,.3,1),box-shadow .4s,border-color .35s}
 .pain-card::after{content:"";position:absolute;inset:auto -30% -55% -30%;height:120px;background:radial-gradient(ellipse at center,rgba(196,112,75,.08) 0%,transparent 72%);opacity:0;transition:opacity .4s}
@@ -146,8 +146,8 @@ nav{display:none;position:absolute;left:0;right:0;top:72px;background:var(--hdr)
 .reveal.is-in{opacity:1;transform:none}
 .pain-card.reveal{transition-delay:calc(var(--i,0) * .1s)}
 @media(max-width:960px){.pain-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:960px){.sec--familiar__frame{opacity:.75;background-size:cover}}
-@media(max-width:700px){.pain-grid{grid-template-columns:1fr;gap:16px}.pain-bridge{border-radius:20px;font-size:1rem;padding:16px 20px;font-weight:600}.sec--familiar__frame{opacity:.45;inset:0}}
+@media(max-width:960px){.sec--familiar__frame{opacity:.26;background-size:cover}}
+@media(max-width:700px){.pain-grid{grid-template-columns:1fr;gap:16px}.pain-bridge{border-radius:20px;font-size:1rem;padding:16px 20px;font-weight:600}.sec--familiar__frame{opacity:.22;inset:0}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.pain-card,.pain-card__icon{transition:none}.pain-card:hover{transform:none}}
 @media(max-width:700px){.vA .sec:nth-of-type(even){background:#F8F2E9}}
 </style></head><body class="vA"><header class="header"><div class="wrap header__in"><a class="logo" href="#"><img src="assets/brand/logo-A-icon.png" alt=""><span><b>Ключик</b><small>онлайн-школа</small></span></a><nav id="nav"><a href="#for-parents">Знакомо?</a><a href="#teacher">Педагог</a><a href="#directions">Направления</a><a href="#reviews">Отзывы</a><a href="#pricing">Цены</a><a href="#signup">Запись</a><a href="#contacts">Контакты</a></nav><button class="burger" aria-label="Меню" onclick="document.getElementById('nav').classList.toggle('open')"><i></i><i></i><i></i></button></div></header><main>
