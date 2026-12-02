@@ -1,0 +1,8 @@
+{
+  "name": "klyuch",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "deploy": "npm run build && node scripts/deploy.mjs"
+  }
+}
