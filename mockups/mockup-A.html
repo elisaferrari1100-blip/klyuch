@@ -22,7 +22,7 @@ hr.div{border:0;border-top:1px solid var(--line);margin:56px 0 40px}
 .logo{display:flex;align-items:center;gap:11px;text-decoration:none}.logo img{height:40px;width:40px;flex-shrink:0;display:block}
 .logo span{display:flex;flex-direction:column;justify-content:center;line-height:1;gap:3px;padding-top:1px}
 .logo b{font:600 1.4375rem/1.05 var(--serif);letter-spacing:-.015em;color:var(--ink)}.logo small{font:700 .6875rem/1 var(--font);letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
-nav{display:flex;gap:28px}nav a{font:700 .9375rem/1 var(--font);text-decoration:none;color:var(--ink);opacity:.8}nav a:hover{opacity:1;color:var(--accent-d)}
+nav{display:flex;gap:6px;align-items:center}nav a{font:700 .6875rem/1 var(--font);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--muted);padding:10px 12px;border-radius:999px;transition:color .2s,background .2s}nav a:hover{color:var(--accent-d);background:var(--tint)}nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .burger{display:none;background:none;border:0;padding:8px;cursor:pointer}.burger i{display:block;width:22px;height:2px;background:var(--ink);margin:5px 0;border-radius:2px}
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;font:700 1rem/1 var(--font);padding:16px 26px;border-radius:var(--r-btn);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s}
@@ -103,7 +103,7 @@ h1{font-size:2.125rem}h2{font-size:1.75rem}body{font-size:1rem}
 .wrap{width:calc(100% - 40px)}.hero{padding:40px 0 var(--sp-sec)}
 .grid--2,.grid--3,.grid--4,.steps,.gallery{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.docs{grid-template-columns:1fr 1fr}
 .teacher{grid-template-columns:1fr}.teacher__photo{max-width:320px}
-nav{display:none;position:absolute;left:0;right:0;top:72px;background:var(--hdr);flex-direction:column;gap:0;padding:8px 20px 16px;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+nav{display:none;position:absolute;left:0;right:0;top:72px;background:var(--hdr);flex-direction:column;gap:4px;padding:8px 20px 16px;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{padding:12px 14px;border-radius:var(--r);border-bottom:0;text-transform:uppercase}
 .burger{display:block}.card{padding:22px}.signup{padding:26px 22px}.actions .btn{flex:1 1 100%}hr.div{margin:40px 0 32px}}
 /* A: тёплый беж + терракота, воздушно */
 :root{--page:#FCF9F4;--hdr:#F3E9DD;--ink:#3F322A;--ink-soft:#8F7B6C;--muted:#7B6B5F;--accent:#C4704B;--accent-d:#A95A38;--tint:#F7E8DD;--card:#F7F1E8;--line:#E8DDCF;--line-d:#D9CBB9;--r:18px;--r-lg:28px;--r-btn:999px}
